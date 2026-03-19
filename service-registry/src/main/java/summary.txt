@@ -1,0 +1,2 @@
+Summary for ..\service-registry.jar
+Decompiled with CFR 0.152
